@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Главная - Портфолио</title>
+    <link rel="stylesheet" href="styles/styles.css">
+    <!-- Подключаем html2pdf библиотеку -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+    <div class="page-container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1 class="header-title">Михаил Логинов</h1>
+                <p class="header-subtitle">Студент-разработчик</p>
+            </div>
+        </header>
+
+        <!-- Navigation -->
+        <nav class="nav">
+            <ul class="nav-list">
+                <li class="nav-item nav-item--active">
+                    <a class="nav-link" href="index.html">Главная</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="pages/projects.html">Проекты</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="pages/diary.html">Дневник</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="pages/contacts.html">Контакты</a>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main">
+            <!-- Profile Section -->
+            <section class="profile-section">
+                <div class="profile-card">
+                    <div class="profile-image-container">
+                        <img src="images/avtor.png" alt="Фото студента" class="profile-image">
+                    </div>
+                    <div class="profile-info">
+                        <h2 class="profile-name">Логинов Михаил Игоревич</h2>
+                        <p class="profile-group">Группа ЭФБО -14 -24</p>
+                        <p class="profile-description">
+                            Увлекаюсь веб-разработкой и изучаю современные технологии. 
+                            Стремлюсь создавать качественные и удобные пользовательские интерфейсы.
+                        </p>
+                        <button class="btn btn-primary" onclick="downloadResume()">Скачать резюме (PDF)</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Skills Section -->
+            <section class="skills-section">
+                <h2 class="section-title">Мои навыки</h2>
+                <div class="skills-grid">
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">HTML/CSS </span>
+                            <span class="skill-percent"> 50%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 50%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">JavaScript</span>
+                            <span class="skill-percent"> 50%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 50%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">Bootstrap </span>
+                            <span class="skill-percent"> 55%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 55%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">React </span>
+                            <span class="skill-percent"> 60%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 60%"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Projects Section -->
+            <section class="projects-section">
+                <h2 class="section-title">Лучшие проекты</h2>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="images/ва.png" alt="Личный сайт">
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Личный сайт</h3>
+                            <p class="project-description">Сайт-портфолио на HTML, CSS и Bootstrap</p>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="images/ва.png" alt="Todo приложение">
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Todo приложение</h3>
+                            <p class="project-description">Приложение для управления задачами на JavaScript</p>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="images/ва.png" alt="Интернет-магазин">
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Интернет-магазин</h3>
+                            <p class="project-description">Прототип магазина с корзиной товаров</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <p class="footer-text">&copy; 2025 Михаил Логинов. Все права защищены.</p>
+                <div class="footer-links">
+                    <a href="pages/contacts.html" class="footer-link">Контакты</a>
+                    <a href="#" class="footer-link">Политика конфиденциальности</a>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="scripts/main.js"></script>
+    <script>
+        function downloadResume() {
+            // Создаем элемент для PDF контента
+            const element = document.createElement('div');
+            element.style.padding = '20px';
+            element.style.backgroundColor = 'white';
+            element.style.color = 'black';
+            element.style.fontFamily = 'Arial, sans-serif';
+            
+            // Получаем текущую дату
+            const currentDate = new Date().toLocaleDateString('ru-RU');
+            
+            // Собираем контент для PDF
+            element.innerHTML = `
+                <div style="text-align: center; margin-bottom: 30px;">
+                    <h1 style="color: #667eea; margin-bottom: 10px;">Михаил Логинов</h1>
+                    <p style="color: #666; font-size: 18px;">Студент-разработчик</p>
+                    <p style="color: #888; font-size: 14px;">Резюме создано: ${currentDate}</p>
+                </div>
+                
+                <div style="margin-bottom: 25px;">
+                    <h2 style="color: #333; border-bottom: 2px solid #667eea; padding-bottom: 5px;">Контактная информация</h2>
+                    <p><strong>Группа:</strong> ЭФБО-14-24</p>
+                    <p><strong>Email:</strong> loginov.m.i@edu.mirea.ru</p>
+                    <p><strong>Телефон:</strong> +7 (999) 999 99 99</p>
+                    <p><strong>GitHub:</strong> https://github.com/S10vesh</p>
+                </div>
+                
+                <div style="margin-bottom: 25px;">
+                    <h2 style="color: #333; border-bottom: 2px solid #667eea; padding-bottom: 5px;">Обо мне</h2>
+                    <p>Увлекаюсь веб-разработкой и изучаю современные технологии. Стремлюсь создавать качественные и удобные пользовательские интерфейсы.</p>
+                </div>
+                
+                <div style="margin-bottom: 25px;">
+                    <h2 style="color: #333; border-bottom: 2px solid #667eea; padding-bottom: 5px;">Навыки</h2>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+                        <div>
+                            <p><strong>HTML/CSS:</strong> 50%</p>
+                            <div style="background: #f0f0f0; height: 8px; border-radius: 4px;">
+                                <div style="background: #667eea; height: 100%; width: 50%; border-radius: 4px;"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <p><strong>JavaScript:</strong> 50%</p>
+                            <div style="background: #f0f0f0; height: 8px; border-radius: 4px;">
+                                <div style="background: #667eea; height: 100%; width: 50%; border-radius: 4px;"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <p><strong>Bootstrap:</strong> 55%</p>
+                            <div style="background: #f0f0f0; height: 8px; border-radius: 4px;">
+                                <div style="background: #667eea; height: 100%; width: 55%; border-radius: 4px;"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <p><strong>React:</strong> 50%</p>
+                            <div style="background: #f0f0f0; height: 8px; border-radius: 4px;">
+                                <div style="background: #667eea; height: 100%; width: 50%; border-radius: 4px;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div style="margin-bottom: 25px;">
+                    <h2 style="color: #333; border-bottom: 2px solid #667eea; padding-bottom: 5px;">Проекты</h2>
+                    <div style="display: grid; gap: 15px;">
+                        <div style="border: 1px solid #ddd; padding: 15px; border-radius: 5px;">
+                            <h3 style="margin: 0 0 10px 0; color: #667eea;">Личный сайт</h3>
+                            <p style="margin: 0; color: #666;">Сайт-портфолио на HTML, CSS и Bootstrap</p>
+                        </div>
+                        <div style="border: 1px solid #ddd; padding: 15px; border-radius: 5px;">
+                            <h3 style="margin: 0 0 10px 0; color: #667eea;">Todo приложение</h3>
+                            <p style="margin: 0; color: #666;">Приложение для управления задачами на JavaScript</p>
+                        </div>
+                        <div style="border: 1px solid #ddd; padding: 15px; border-radius: 5px;">
+                            <h3 style="margin: 0 0 10px 0; color: #667eea;">Интернет-магазин</h3>
+                            <p style="margin: 0; color: #666;">Прототип магазина с корзиной товаров</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div style="text-align: center; margin-top: 30px; padding-top: 20px; border-top: 1px solid #ddd;">
+                    <p style="color: #888; font-size: 12px;">Сгенерировано с сайта-портфолио</p>
+                </div>
+            `;
+
+            // Настройки для PDF
+            const opt = {
+                margin: 10,
+                filename: `Resume_Mikhail_Loginov_${currentDate.replace(/\./g, '_')}.pdf`,
+                image: { type: 'jpeg', quality: 0.98 },
+                html2canvas: { scale: 2 },
+                jsPDF: { unit: 'mm', format: 'a4', orientation: 'portrait' }
+            };
+
+            // Генерируем и скачиваем PDF
+            html2pdf().set(opt).from(element).save();
+        }
+    </script>
+</body>
+</html>

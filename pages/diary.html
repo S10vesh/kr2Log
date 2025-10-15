@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Дневник - Портфолио</title>
+    <link rel="stylesheet" href="../styles/styles.css">
+</head>
+<body>
+    <div class="page-container">
+        <header class="header">
+            <div class="header-content">
+                <h1 class="header-title">Иван Иванов</h1>
+                <p class="header-subtitle">Студент-разработчик</p>
+            </div>
+        </header>
+
+        <nav class="nav">
+            <ul class="nav-list">
+                <li class="nav-item">
+                    <a class="nav-link" href="../index.html">Главная</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="projects.html">Проекты</a>
+                </li>
+                <li class="nav-item nav-item--active">
+                    <a class="nav-link" href="diary.html">Дневник</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="contacts.html">Контакты</a>
+                </li>
+            </ul>
+        </nav>
+
+        <main class="main">
+            <section class="diary-page">
+                <h2 class="page-title">Мой учебный прогресс</h2>
+                
+                <div class="diary-content">
+                    <div class="progress-section">
+                        <h3 class="section-subtitle">Текущие курсы</h3>
+                        <div class="courses-grid">
+                            <div class="course-item">
+                                <div class="course-header">
+                                    <span class="course-name">Веб-разработка</span>
+                                    <span class="course-percent"> 50%</span>
+                                </div>
+                                <div class="course-progress">
+                                    <div class="course-bar" style="width: 50%"></div>
+                                </div>
+                            </div>
+                            <div class="course-item">
+                                <div class="course-header">
+                                    <span class="course-name">JavaScript</span>
+                                    <span class="course-percent"> 50%</span>
+                                </div>
+                                <div class="course-progress">
+                                    <div class="course-bar" style="width: 50%"></div>
+                                </div>
+                            </div>
+                            <div class="course-item">
+                                <div class="course-header"> 
+                                    <span class="course-name">React</span>
+                                    <span class="course-percent"> 50%</span>
+                                </div>
+                                <div class="course-progress">
+                                    <div class="course-bar" style="width: 50%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="entries-section">
+                        <h3 class="section-subtitle">Записи дневника</h3>
+                        <div class="entries-list">
+                            <div class="entry-item completed">
+                                <div class="entry-date">15 ноября 2025</div>
+                                <div class="entry-content">
+                                    <h4 class="entry-title">Верстка макета сайта</h4>
+                                    <p class="entry-description">
+                                        Завершил верстку адаптивного макета личного сайта. 
+                                        Использовал Flexbox и Grid для создания современного дизайна.
+                                    </p>
+                                </div>
+                                <div class="entry-status">✓ Завершено</div>
+                            </div>
+                            <div class="entry-item completed">
+                                <div class="entry-date">15 ноября 2025</div>
+                                <div class="entry-content">
+                                    <h4 class="entry-title">JavaScript основы</h4>
+                                    <p class="entry-description">
+                                        Изучил основы JavaScript: переменные, функции, обработка событий. 
+                                        Создал простое Todo приложение.
+                                    </p>
+                                </div>
+                                <div class="entry-status">✓ Завершено</div>
+                            </div>
+                            <div class="entry-item in-progress">
+                                <div class="entry-date">15 ноября 2025</div>
+                                <div class="entry-content">
+                                    <h4 class="entry-title">Работа с формами</h4>
+                                    <p class="entry-description">
+                                        Изучаю валидацию форм и работу с пользовательским вводом. 
+                                        Практикую создание интерактивных форм.
+                                    </p>
+                                </div>
+                                <div class="entry-status">⏳ В процессе</div>
+                            </div>
+                            <div class="entry-item in-progress">
+                                <div class="entry-date">15 ноября 2025</div>
+                                <div class="entry-content">
+                                    <h4 class="entry-title">Адаптивный дизайн</h4>
+                                    <p class="entry-description">
+                                        Углубляю знания по адаптивному дизайну. 
+                                        Изучаю медиа-запросы и mobile-first подход.
+                                    </p>
+                                </div>
+                                <div class="entry-status">⏳ В процессе</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="add-entry-section">
+                    <h3 class="section-subtitle">Добавить новую запись</h3>
+                    <form class="entry-form">
+                        <div class="form-group">
+                            <label for="entryDate" class="form-label">Дата</label>
+                            <input type="date" id="entryDate" class="form-input" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="entryTitle" class="form-label">Название темы</label>
+                            <input type="text" id="entryTitle" class="form-input" placeholder="Введите название темы" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="entryDescription" class="form-label">Описание</label>
+                            <textarea id="entryDescription" class="form-textarea" placeholder="Опишите выполненную работу..." required></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="entryStatus" class="form-label">Статус</label>
+                            <select id="entryStatus" class="form-select" required>
+                                <option value="">Выберите статус</option>
+                                <option value="completed">Завершено</option>
+                                <option value="in-progress">В процессе</option>
+                                <option value="planned">Запланировано</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Добавить запись</button>
+                    </form>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <div class="footer-content">
+                <p class="footer-text">&copy;Логинов Михаил. Все права защищены.</p>
+                <div class="footer-links">
+                    <a href="contacts.html" class="footer-link">Контакты</a>
+                    <a href="#" class="footer-link">Политика конфиденциальности</a>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="../scripts/main.js"></script>
+</body>
+</html>

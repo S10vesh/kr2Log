@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Проекты - Портфолио</title>
+    <link rel="stylesheet" href="../styles/styles.css">
+</head>
+<body>
+    <div class="page-container">
+        <header class="header">
+            <div class="header-content">
+                <h1 class="header-title">Михаил Логинов</h1>
+                <p class="header-subtitle">Студент-разработчик</p>
+            </div>
+        </header>
+
+        <nav class="nav">
+            <ul class="nav-list">
+                <li class="nav-item">
+                    <a class="nav-link" href="../index.html">Главная</a>
+                </li>
+                <li class="nav-item nav-item--active">
+                    <a class="nav-link" href="projects.html">Проекты</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="diary.html">Дневник</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="contacts.html">Контакты</a>
+                </li>
+            </ul>
+        </nav>
+
+        <main class="main">
+            <section class="projects-page">
+                <div class="page-header">
+                    <h2 class="page-title">Мои проекты</h2>
+                    <div class="filter-tabs">
+                        <button class="filter-btn active" data-filter="all">Все</button>
+                        <button class="filter-btn" data-filter="html">HTML/CSS</button>
+                        <button class="filter-btn" data-filter="js">JavaScript</button>
+                        <button class="filter-btn" data-filter="react">React</button>
+                    </div>
+                </div>
+
+                <div class="projects-grid-large">
+                    <div class="project-card-large" data-category="html">
+                        <div class="project-image-large">
+                            <img src="../images/imagesss.png" alt="Личный сайт">
+                        </div>
+                        <div class="project-content-large">
+                            <h3 class="project-title-large">Личный сайт</h3>
+                            <p class="project-description-large">
+                                Полностью адаптивный сайт-портфолио, созданный с использованием HTML5, CSS3 и Bootstrap 5.
+                                Включает все современные практики веб-разработки.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">HTML</span>
+                                <span class="tech-tag">CSS</span>
+                                <span class="tech-tag">Bootstrap</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card-large" data-category="js">
+                        <div class="project-image-large">
+                            <img src="../images/imagesss.png" alt="Todo приложение">
+                        </div>
+                        <div class="project-content-large">
+                            <h3 class="project-title-large">Todo приложение</h3>
+                            <p class="project-description-large">
+                                Интерактивное приложение для управления задачами с возможностью добавления, 
+                                редактирования, удаления и фильтрации задач. Использует LocalStorage для сохранения данных.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">LocalStorage</span>
+                                <span class="tech-tag">CSS3</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card-large" data-category="react">
+                        <div class="project-image-large">
+                            <img src="../images/imagesss.png" alt="Интернет-магазин">
+                        </div>
+                        <div class="project-content-large">
+                            <h3 class="project-title-large">Интернет-магазин</h3>
+                            <p class="project-description-large">
+                                Прототип интернет-магазина с функциональностью корзины, фильтрации товаров 
+                                и динамическим обновлением интерфейса. Реализован на React с использованием хуков.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">API</span>
+                                <span class="tech-tag">Context</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card-large" data-category="html">
+                        <div class="project-image-large">
+                            <img src="../images/imagesss.png" alt="Портфолио">
+                        </div>
+                        <div class="project-content-large">
+                            <h3 class="project-title-large">Портфолио Bootstrap</h3>
+                            <p class="project-description-large">
+                                Современное портфолио с использованием Bootstrap 5, анимациями CSS 
+                                и адаптивным дизайном. Полностью соответствует современным стандартам веб-разработки.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Bootstrap</span>
+                                <span class="tech-tag">CSS3</span>
+                                <span class="tech-tag">JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <div class="footer-content">
+                <p class="footer-text">&copy; 2025 Михаил Логинов. Все права защищены.</p>
+                <div class="footer-links">
+                    <a href="contacts.html" class="footer-link">Контакты</a>
+                    <a href="#" class="footer-link">Политика конфиденциальности</a>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="../scripts/main.js"></script>
+</body>
+</html>
